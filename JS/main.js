@@ -341,39 +341,38 @@ function checkoutViaWhatsApp() {
     const cart = JSON.parse(localStorage.getItem('cart')) || [];
     
     if (cart.length === 0) {
-        alert('السلة فارغة! أضف بعض المنتجات أولاً.');
+        alert('سلة المشتريات فارغة! يرجى إضافة بعض المنتجات أولاً.');
         return;
     }
     
-    // WhatsApp phone number (replace with your actual number)
-    const phone = "201111138646"; // Your WhatsApp number in international format
+    const phone = "201111138646"; // رقم واتساب المطعم
     
-    // Build the message
-    let message = "🍕 طلب جديد من بيتزا الكوثر\n\n";
-    message += "المنتجات المطلوبة:\n";
+    let message = "السلام عليكم ورحمة الله وبركاته 🌹\n";
+    message += "أرغب في تأكيد الطلب التالي من *بيتزا الكوثر*:\n\n";
     
     let totalPrice = 0;
     cart.forEach((item, index) => {
         const itemTotal = item.price * item.quantity;
         totalPrice += itemTotal;
         
-        message += `${index + 1}. ${item.name}`;
+        message += `🔹 ${index + 1}. ${item.name}`;
         if (item.size) {
-            message += ` (${item.size})`;
+            message += ` — الحجم: ${item.size}`;
         }
-        message += `\n   الكمية: ${item.quantity}\n   السعر: ${itemTotal} ج.م\n\n`;
+        message += `\n   ▪ الكمية: ${item.quantity}\n   ▪ السعر: ${itemTotal} ج.م\n\n`;
     });
     
-    message += `💰 الإجمالي: ${totalPrice} ج.م\n`;
-    message += `📍 العنوان: السويس — بجوار شركة B.TEC القديمة\n\n`;
-    message += "شكراً لاختياركم بيتزا الكوثر! 🍕";
+    message += `💰 *الإجمالي:* ${totalPrice} ج.م\n\n`;
     
-    // Create WhatsApp URL
+    // 📝 بيانات العميل (فارغة ليملأها بنفسه)
+    message += "👤 *الاسم:* ..........................\n";
+    message += "📞 *رقم الهاتف:* ..........................\n";
+    message += "📍 *العنوان (العميل):* ..........................\n\n";
+    
+    message += "شكراً لاختياركم *بيتزا الكوثر* 🍕🌹";
+    
     const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
-    
-    // Open WhatsApp
     window.open(url, "_blank");
-    
-    // Close cart after sending
     open_close_cart();
 }
+

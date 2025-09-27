@@ -684,6 +684,203 @@ header .top_header .header_icons .icon .count{
     header .top_header .category_nav{  margin-left: -20px; gap: 10px; }
 }
 
+/* IMPORTANT: Replace the existing @media (max-width:420px) rule in your CSS file with these rules */
+
+@media (max-width:420px){
+    body {
+        padding-top: 170px;
+    }
+
+    header .top_header .container {
+        padding: 2px 0px;
+       
+    }
+
+    /* Logo - Much smaller size */
+    header .top_header .logo {
+        width: 60px !important;
+        min-width: 60px !important;
+        max-width: 60px !important;
+        flex: 0 0 60px !important;
+        border-width: 2px;
+    }
+
+    /* Brand text adjustments */
+    header .top_header .container .brand {
+        margin-right: 8px;
+        margin-left: 8px;
+        margin-top: 5px;
+    }
+
+    header .top_header .container .brand h1 {
+        font-size: 20px !important;
+        font-weight: 900 !important;
+        line-height: 1.2 !important;
+        margin-bottom: 2px !important;
+    }
+
+    header .top_header .container .brand p {
+        font-size: 12px;
+        font-weight: 800;
+        line-height: 1.3;
+        margin-bottom: 2px;
+    }
+
+    /* Category navigation */
+    header .top_header .category_nav {
+        width: 180px;
+        margin-left: 5px;
+    }
+
+    header .top_header .category_nav .category_btn {
+        padding: 0 8px;
+    }
+
+    header .top_header .category_nav .category_btn p {
+        font-size: 13px;
+    }
+
+    /* Header icons */
+    header .top_header nav .header_icons {
+        margin-left: 5px;
+        font-size: 24px;
+    }
+
+    header .top_header nav .header_icons .icon i {
+        font-size: 24px;
+    }
+    header .top_header nav .header_icons{ margin-right: 110px; }
+
+    /* 40px gap before the category button/list */
+   
+
+    /* Slider adjustments */
+    .slider .container {
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .slider-hero .hero-card {
+        padding: 12px;
+    }
+
+    .slider-hero .hero-card h2 {
+        font-size: 16px;
+    }
+
+    .slider-hero .hero-card p {
+        font-size: 12px;
+    }
+}
+
+/* Additional breakpoint for very small screens (300px-380px) */
+@media (max-width:380px){
+    body {
+        padding-top: 160px;
+    }
+
+    header .top_header .container {
+        padding: 6px 8px;
+        gap: 6px;
+    }
+
+    /* Even smaller logo */
+    header .top_header .logo {
+        width: 32px !important;
+        min-width: 32px !important;
+        max-width: 32px !important;
+        flex: 0 0 32px !important;
+    }
+
+    header .top_header .container .brand h1 {
+        font-size: 14px;
+        font-weight: 700;
+    }
+
+    header .top_header .container .brand p {
+        font-size: 8px;
+        font-weight: 500;
+    }
+
+    header .top_header .category_nav {
+        width: 160px;
+    }
+
+    header .top_header .category_nav .category_btn p {
+        font-size: 11px;
+    }
+
+    header .top_header .header_icons .icon i {
+        font-size: 18px;
+    }
+
+    header .top_header .header_icons .icon .count {
+        width: 16px;
+        height: 16px;
+        line-height: 16px;
+        font-size: 9px;
+        top: -8px;
+        right: -8px;
+    }
+}
+
+/* Breakpoint for very tiny screens (300px and below) */
+@media (max-width:320px){
+    /* Smallest logo size */
+    header .top_header .logo {
+        width: 28px !important;
+        min-width: 28px !important;
+        max-width: 28px !important;
+        flex: 0 0 28px !important;
+    }
+
+    header .top_header .container .brand h1 {
+        font-size: 12px;
+    }
+
+    header .top_header .container .brand p {
+        font-size: 7px;
+    }
+
+    header .top_header .category_nav {
+        width: 140px;
+    }
+
+    header .top_header .category_nav .category_btn p {
+        font-size: 10px;
+    }
+}
+
+/* Override any existing logo styles with higher specificity */
+@media (max-width:420px){
+    header .top_header .container .logo {
+        width: 100px !important;
+        min-width: 100px !important;
+        max-width: 100px !important;
+        flex: 0 0 100px !important;
+    }
+}
+
+@media (max-width:380px){
+    header .top_header .container .logo {
+        width: 80px !important;
+        min-width: 80px !important;
+        max-width: 80px !important;
+        flex: 0 0 80px !important;
+    }
+}
+
+@media (max-width:320px){
+    header .top_header .container .logo {
+        width: 60px !important;
+        min-width: 60px !important;
+        max-width: 60px !important;
+        flex: 0 0 60px !important;
+    }
+}
+
+
+
 /* Slider layout: swiper left, hero right */
 .slider .container{
     display: flex;
@@ -753,7 +950,7 @@ header .top_header .header_icons .icon .count{
 
 /* Inline styles migrated from index.html */
 .logo{
-    display:block; 
+    display:flex; 
 }
 .brand{
     display :block;
