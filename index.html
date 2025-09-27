@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="x-ua-compatible" content="IE=edge">
+    <meta name="description" content="ALKWTHER-Pizza-Restaurant">
+    <meta name="keywords" content="pizza, ALKWTHER, Pizza, e-commerce, Suez, restaurant, food, deliveryو, بيتزا, الكوثر, مطعم, سويس, توصيل, طعام">
+    <title>بيتزا الكوثر</title>
+
+
+   <link rel="icon" href="/images/logo.jpg">
+ <!-- Link Swiper's CSS -->
+ <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+ 
+     <!-- File CSS -->
+         <link rel="stylesheet" href="CSS/style.css">
+    </head>
+<body>
+
+    <div class="cart">
+        <div class="top_cart">
+            <h3>العناصر في السلة: <span class="Count_item_cart">0</span></h3>
+            <span onclick="open_close_cart()" class="close_cart"><i class="fa-regular fa-circle-xmark"></i></span>
+        </div>
+
+
+        <div class="items_in_cart" id="cart_items">
+
+
+
+        </div>
+
+
+        <div class="bottom_cart">
+            <div class="total">
+                <p>الإجمالي</p>
+                <p class="price_cart_toral">$0</p>
+            </div>
+
+            <div class="button_cart">
+                <span onclick="checkoutViaWhatsApp()" class="btn_cart btn">إتمام الشراء عبر الواتساب</span>
+                <span onclick="open_close_cart()" class="btn_cart trans_bg btn">تسوق المزيد</span>
+            </div>
+        </div>
+
+    </div>
+
+    <header>
+        <div class="top_header">
+            <div class="container">
+                <a href="index.html" class="logo"> <img src="/images/logo.jpg" alt="الشعار"></a>
+
+                <div class="brand">
+                    <h1>PIZZA ALKWTHER</h1>
+                    <p>توصيل منزلي سريع — Fresh & Delicious</p>
+                  </div>
+
+
+                        <nav class="nav">
+
+                            <span onclick="open_Menu()" class="open_menu"><i class="fa-solid fa-bars"></i></span>
+
+
+                            <div class="category_nav">
+
+                                <div onclick="Open_Categ_list()" class="category_btn">
+                                    <i class="fa-solid fa-bars"></i>
+                                    <p>تصفح الفئات</p>
+                                    <i class="fa-solid fa-angle-down"></i>
+
+                                </div>
+
+
+                                <div class="category_nav_list">
+                                    <a href="#regular">بيتزا عادية</a>
+                                    <a href="#meat">بيتزا اللحوم</a>
+                                    <a href="#chicken">بيتزا الفراخ</a>
+                                    <a href="#veg">جبن وخضروات ومشروم</a>
+                                    <a href="#choice">بيتزا من اختيارك</a>
+                                    <a href="#jumbo">بيتزا جامبو</a>
+                                    <a href="#delivery">التوصيل</a>
+                                    <a href="#extras">الإضافات</a>
+
+
+
+                                </div>
+
+                            </div>
+
+                            <ul class="nav_links">
+
+                                <span onclick="open_Menu()" class="close_menu"><i class="fa-regular fa-circle-xmark"></i></span>
+
+                                <li><a href="https://wa.me/201111138646" target="_blank">اطلب عن طريق الواتسات</a></li>
+                                <li><a href="https://www.facebook.com/share/1BD9Bx8nxf/" target="_blank">تابعنا</a></li>
+                                <li><a href="https://maps.google.com/?q=30.0444,31.2357" target="_blank">موقعنا</a></li>
+                                <li class="contact-menu"><a href="#" onclick="toggleContactMenu(event)">اتصل بنا</a>
+                                    <ul class="contact-list">
+                                        <li><a href="tel:+201111138646">01111138646</a></li>
+                                        <li><a href="tel:+201111995299">01111995299</a></li>
+                                        <li><a href="tel:+201026278808">01026278808</a></li>
+                                    </ul>
+                                </li>
+
+
+                            </ul>
+
+                            <div class="header_icons">
+                                <div onclick="open_close_cart()" class="icon">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span class="count count_item_header">0</span>
+                                </div>
+                            </div>
+
+                        </nav>
+
+                      
+
+
+
+            </div>
+        </div>
+
+
+
+
+    </header>
+
+
+    <div class="slider">
+        <div class="container">
+
+
+            <!-- Swiper -->
+            <div class="slide-swp mySwiper">
+
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <a href="#"><img src="/images/Menu.jpg" alt=""></a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="#"><img src="/images/Menu2.jpg" alt=""></a>
+                    </div>
+
+
+
+                </div>
+                <div class="swiper-pagination"></div>
+
+            </div>
+
+            <aside class="slider-hero">
+                <div class="hero-card">
+                    <h2>أفضل بيتزا في الكوثر — توصيل حتى باب بيتك</h2>
+                    <p>عجينة طازجة، صلصة بيتزا محضّرة يوميًا، ومكوّنات طازجة. جرب أشهى المارغريتا أو ابتكر بيتزتك بنفسك.</p>
+                    <p style="font-weight:600;color:#d6342a">
+                        📍 العنوان: <a href="https://www.google.com/maps?q=29.9668,32.5498" target="_blank" style="color:#d6342a;text-decoration:underline">
+                        السويس — بجوار شركة B.TEC القديمة</a>
+                      </p>
+                    <a class="hero-cta" href="https://wa.me/201111138646" target="_blank" rel="noopener">اطلب الآن</a>
+                </div>
+            </aside>
+
+
+        </div>
+    </div>
+
+
+    <div class="container" id="menu-root"></div>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>بيتزا الكوثر</h3>
+                    <p>أفضل بيتزا في السويس - توصيل سريع وطازج</p>
+                </div>
+                <div class="footer-section">
+                    <h4>تواصل معنا</h4>
+                    <div class="contact-info">
+                        <p><a href="tel:+201111138646"><i class="fa-solid fa-phone"></i> 01111138646</a></p>
+                        <p><a href="tel:+201111995299"><i class="fa-solid fa-phone"></i> 01111995299</a></p>
+                        <p><a href="tel:+201026278808"><i class="fa-solid fa-phone"></i> 01026278808</a></p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>موقعنا</h4>
+                    <p><a href="https://maps.google.com/?q=29.9668,32.5498" target="_blank"><i class="fa-solid fa-location-dot"></i> السويس — بجوار شركة B.TEC القديمة</a></p>
+                </div>
+                <div class="footer-section">
+                    <h4>تابعنا</h4>
+                    <div class="social-links">
+                        <a href="https://wa.me/201111138646" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://www.facebook.com/share/1BD9Bx8nxf/" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 بيتزا الكوثر. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="JS/swiper.js"></script>
+       <!-- Dynamic menu renderer -->
+      <script src="JS/menu.js"></script>
+      
+      <!-- Category navigation smooth scrolling -->
+      <script src="JS/select.js"></script>
+
+      <!-- File JS -->
+      <script src="JS/main.js"></script>
+
+
+
+</body>
+</html>
