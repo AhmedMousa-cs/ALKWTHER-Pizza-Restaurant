@@ -114,7 +114,7 @@ function updateCart() {
             <div class="item_cart">
                 <img src="${item.img}" alt="">
                 <div class="content">
-                    <h4>${item.name}</h4>
+                    <h4>${item.name}${item.size ? ` - ${item.size}` : ''}</h4>
                     <p class="price_cart">EGP ${total_Price_item}</p>
                     <div class="quantity_control">
                         <button class="decrease_quantity" data-index=${index}>-</button>
@@ -137,7 +137,7 @@ function updateCart() {
                                 <img src="${item.img}" alt="">
 
                                 <div class="content">
-                                    <h4>${item.name}</h4>
+                                    <h4>${item.name}${item.size ? ` - ${item.size}` : ''}</h4>
                                     <p class="price_cart">EGP ${total_Price_item}</p>
                                     <div class="quantity_control">
                                         <button class="decrease_quantity" data-index=${index}>-</button>

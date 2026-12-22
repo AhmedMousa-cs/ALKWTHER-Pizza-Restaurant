@@ -1,0 +1,12 @@
+# IDE / editors
+.idea/
+.vscode/
+*.iml
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Caches / logs
+__pycache__/
+*.log
